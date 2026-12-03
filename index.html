@@ -44,7 +44,7 @@ footer{max-width:980px;margin:0 auto;padding:0 20px 40px;font-size:14px;color:va
 
 <section>
 <h2>What this page shows</h2>
-<p>Every gold doré entry into the United States is recorded by the Census Bureau with a declared country of origin, a customs district, a month and a weight. This page sets those records against the U.S. Geological Survey (USGS) world mine production tables. An origin that is credited with doré but has no mine production on record is a reason to look at the customs filings behind the entries. It is not proof of a false origin, unlawful transit or any crime: doré can be recycled or partly refined metal, and the declared origin depends on how each entry was classified at customs.</p>
+<p>Every gold doré entry into the United States is recorded by the Census Bureau with a declared country of origin, a customs district, a month and a weight. This page sets those records against the U.S. Geological Survey (USGS) world mine production tables. An origin that is credited with doré but has no mine production on record is a reason to look at the customs filings behind the entries. It is not proof of a false origin, unlawful transit or any crime: doré can be recycled or partly refined metal, and a declared customs origin does not necessarily show where the gold was mined.</p>
 <p class="small">Weights are in kilograms of gold content as reported by the Census Bureau. Public Census records carry no importer names.</p>
 </section>
 
@@ -65,7 +65,7 @@ footer{max-width:980px;margin:0 auto;padding:0 20px 40px;font-size:14px;color:va
 
 <section>
 <h2>Producing countries: volume comparison</h2>
-<p>For countries that mine gold, the origin check cannot apply. The comparison here sets U.S. imports of doré, refined bullion and the gold content of ores from a country against the mine production the USGS records for it, then adds the gold the country itself declares importing (UN Comtrade). Years of estimated USGS production are left out. A flag means imports matched or exceeded that sum in two or more consecutive years. Stocks carried over from earlier years, recycled metal and reporting lags can each lift imports above that sum, and the comparison only catches imports at least equal to a country's whole recorded supply.</p>
+<p>For countries that mine gold, the origin check cannot apply. The comparison here sets U.S. imports of doré, refined bullion and the gold content of ores from a country against the mine production the USGS records for it, then adds the gold the country itself declares importing (UN Comtrade), converted from declared value at $1,000 per troy ounce. Years of estimated USGS production are left out. A flag means imports matched or exceeded that sum in two or more consecutive years. Stocks carried over from earlier years, recycled metal and reporting lags can each lift imports above that sum, and the comparison flags a country only when U.S. imports from it reach its whole recorded supply.</p>
 <div class="scroll"><table id="h2"></table></div>
 <p class="small">The table shows the main specification (doré, refined bullion and the gold content of ores). Results with doré and ores only, and with other unwrought gold (7108.12.50) added, are in the data deposit. The main reading treats a year with no UN Comtrade import line as not observed, so a run of flagged years breaks there and the result stays open. The alternative reading, set after the data were seen, counts such a year as zero imports when the country reported other trade that year.</p>
 </section>
@@ -77,7 +77,7 @@ footer{max-width:980px;margin:0 auto;padding:0 20px 40px;font-size:14px;color:va
 <li>U.S. Geological Survey, Minerals Yearbook, Gold, world mine production tables, 2016, 2020 and 2022 editions.</li>
 <li>UN Comtrade public data, own imports and exports of reporting countries, accessed November 27, 2026.</li>
 </ul>
-<p class="small">The indicators follow the author's registered protocol, "Plausibility Indicators for Screening Illicit-Flow Risk" (version 0.9). A data deposit with the raw files, SHA-256 hashes and a script that rebuilds every figure on this page is held by the author and available on request. Figures will differ slightly from later Census revisions.</p>
+<p class="small">The indicators follow the author's protocol "Plausibility Indicators for Screening Illicit-Flow Risk" (version 0.9), registered retrospectively on OSF on November 27, 2026, after the data had been seen, and under embargo until November 26, 2030. The data, reproduction script, derived outputs, documentation and SHA-256 hashes are in the <a href="https://github.com/carlosdasilva-research/gold-origin-monitor/releases/tag/v1.0.0">versioned research deposit (v1.0.0)</a>. Figures will differ slightly from later Census revisions.</p>
 </section>
 </main>
 <footer>Carlos Eduardo da Silva · ORCID <a href="https://orcid.org/0009-0004-6475-9056">0009-0004-6475-9056</a> · silvacaedu202@gmail.com<br>Last data month: September 2026. Page built December 3, 2026.</footer>
